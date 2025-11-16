@@ -1,4 +1,13 @@
 html {
-    background-color: rgb(228, 120, 120);
-    font-size: 50px;
+    background-color: rgb(49, 50, 62);
+}
+
+.card {
+    position: absolute;
+    background-color: white;
+    border-radius: 15px;
+    width: 50vw;
+    height: 50vh;
+    left: 25vw;
+    top: 25vh;
 }
