@@ -20,11 +20,13 @@ function validateEmail() {
         emailErrorMessage.style.display = "none";
         emailInpt.style.color = "black";
         emailInpt.style.borderColor = "black";
+        emailInpt.style.backgroundColor = "wheat";
     }
     else {
         emailErrorMessage.style.display = "inline";
         emailInpt.style.color = "hsl(4, 100%, 67%)";
         emailInpt.style.borderColor = "hsl(4, 100%, 67%)";
+        emailInpt.style.backgroundColor = "hsla(4, 66%, 91%, 1.00)";
     }
 };
 

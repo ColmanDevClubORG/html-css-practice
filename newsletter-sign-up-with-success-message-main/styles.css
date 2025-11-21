@@ -67,6 +67,7 @@ body {
     color: black;
     border: 1px solid black;
     transition: all 0.3s ease;
+    background-color: wheat;
 }
 
 h2 {
