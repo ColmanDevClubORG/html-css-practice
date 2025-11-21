@@ -18,7 +18,7 @@ The designs were created to the following widths:
 ### Neutral
 
 - Blue 800: hsl(234, 29%, 20%)
-- Blue 700: hsl(235, 18%, 26%)
+- Blue 700: hsla(235, 18%, 26%, 1.00)
 - Grey: hsl(0, 0%,58%)
 - White: hsl(0, 0%, 100%)
 

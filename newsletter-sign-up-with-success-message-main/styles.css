@@ -1,0 +1,159 @@
+body {
+    font-family: 'Roboto-Regular', sans-serif;
+    background-color: hsla(235, 18%, 26%, 1.00);
+    height: 95vh;
+    width: 95vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container,
+.success-state {
+    justify-content: center;
+    align-content: center;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: row;
+    height: 60vh;
+    width: 60vw;
+    background-color:  hsl(0, 0%, 100%);
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+.content-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.illustration {
+    width: auto;
+    height: 100%;
+    object-fit: scale-down;
+    margin-left: auto;
+}
+
+.bullet-icon {
+    margin-right: 1rem;
+}
+
+.bullet {
+    display: flex;
+    align-items: center;
+}
+
+.email-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.email-title {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.email-input {
+    height: 3rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    color: black;
+    border: 1px solid black;
+    transition: all 0.3s ease;
+    background-color: wheat;
+}
+
+h2 {
+    font-size: small;
+}
+
+.email-error-message {
+    display: none;
+    color:hsl(4, 100%, 67%);
+}
+
+.subscribe-button {
+    height: 3rem;
+    border-radius: 0.5rem;
+    background-image: linear-gradient(to right, hsl(4, 100%, 67%), hsl(46, 91%, 54%), hsl(4, 100%, 67%));
+    color: white;
+    cursor: pointer;
+}
+
+.success-state {
+    display: none;
+    flex-direction: column;
+    height: 50vh;
+    width: 30vw;
+    background-color:  hsl(0, 0%, 100%);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    justify-content: space-around;
+}
+
+.success-symbol {
+    height: 15%;
+    width: 15%;
+}
+
+.dismiss-button {
+    height: 3rem;
+    border-radius: 0.5rem;
+    background-image: linear-gradient(to right, hsl(4, 100%, 67%), hsl(46, 91%, 54%), hsl(4, 100%, 67%));
+    color: white;
+    cursor:pointer;                                                            
+}
+
+.credits {
+    position: absolute;
+    bottom: 1.5rem;
+    color: white;
+    text-align: center;
+}
+
+/* Only this animation was done with AI! */
+
+.star-wall {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 10rem;
+    overflow: hidden;
+}
+
+
+.star-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    width: 2rem;
+    gap: 1rem;
+}
+
+#star-column-1 .star,
+#star-column-3 .star {
+  transform: translateY(-50px);
+  animation: scroll-down 8s linear infinite;
+}
+
+@keyframes scroll-down {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(0%); }
+}
+
+#star-column-2 .star {
+  animation: scroll-up 8s linear infinite;
+}
+
+@keyframes scroll-up {
+  0% { transform: translateY(0%); }
+  100% { transform: translateY(-100%); }
+}
