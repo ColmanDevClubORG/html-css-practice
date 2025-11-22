@@ -1,0 +1,118 @@
+@font-face {
+    font-family:Roboto ;
+    src: url(./assets/fonts/Roboto-Regular.ttf);
+}
+
+
+
+
+body {
+    background-color: hsl(234, 29%, 20%);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    font-family: 'Roboto';
+}
+
+
+.container {
+    display: flex;
+    background: white;
+    width: 843px;
+    height: 592px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+#left-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+    width: 350px;
+    margin-left:15px;
+
+}
+
+#left-side h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+#left-side p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height:1.45;
+}
+#left-side ul {
+    padding: 0;
+    margin: 0 0 30px 0;
+}
+
+#left-side li {
+    list-style: none;
+    display: flex;       
+    align-items: center;    
+    gap: 12px;                
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+#left-side img {
+    width: 20px;
+}
+
+label {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 95%;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+button {
+    background-color: hsl(234, 29%, 20%);
+    color: white;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    width: 103%;
+}
+
+button:hover {
+    background-color: hsl(4, 100%, 67%);
+}
+
+
+#right-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ff4664, #ff8f40);
+    width: 390px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    border-radius: 15px;
+}
+
+#right-side img {
+    width: 100%;
+    height: auto;
+    
+}
+
+
