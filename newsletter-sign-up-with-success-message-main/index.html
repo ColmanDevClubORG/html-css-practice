@@ -1,52 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
+
   <title>Frontend Mentor | Newsletter sign-up form with success message</title>
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    .page {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      width: 100vw;
+
+    }
+
+    .grey-ground {
+      display: flex;
+      background-color: #36384D;
+      justify-content: center;
+      align-items: center;
+      width: 60vw;
+      height: 80vh;
+    }
+
+    .white-ground {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      background-color: white;
+      align-items: center;
+      width: 40vw;
+      height: 50vh;
+      border-radius: 12px;
+      padding: 25px 5px;
+    }
+
+
+    .photo {
+      width: 45%;
+      height: 100%;
+    }
+
+    .photo-item {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .text {
+      width: 45%;
+      height: 100%;
+      text-align: left;
+    }
+
+    .title {
+      font-weight: bold;
+      font-size: 28px;
+      margin-top: 20px;
+
+    }
+
+    .sub-title {
+      margin-top: 20px;
+      font-size: 12px;
+
+
+    }
+
+    .line-1 {
+      display: flex;
+      flex-direction: row;
+      font-size: 10px;
+      margin-top: 10px;
+      align-items: center;
+    }
+
+    .text-1 {
+      display: flex;
+      align-items: center;
+      text-align: end;
+      margin-left: 7px;
+    }
+
+    .email-title {
+      display: flex;
+      flex-direction: row;
+      margin-top: 20px;
+      font-size: 10px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: row;
+      width:250px;
+      height: 35px; 
+    }
+    .btn{
+      display: flex;
+      color:rgb(236, 229, 229);
+      background-color: #232840;
+      border-radius: 3px;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+      width:250px;
+      height: 35px;
+    }
   </style>
 </head>
+
 <body>
 
-  <!-- Sign-up form start -->
+  <div class="page">
+    <div class="grey-ground">
+      <div class="white-ground">
+        <div class="text">
+          <div class="title"> Stay updated!</div>
+          <div class="sub-title"> Join 60,000+ product managers receiving monthly updates on:</div>
+          <div class="line-1">
+            <img src=assets\images\icon-list.svg>
+            <div class="text-1">
+              Product discovery and building what matters
+            </div>
+          </div>
+          <div class="line-1">
+            <img src=assets\images\icon-list.svg>
+            <div class="text-1">
+              Measuring to ensure updates are a success
+            </div>
+          </div>
+          <div class="line-1">
+            <img src=assets\images\icon-list.svg>
+            <div class="text-1">
+              And much more!
+            </div>
+          </div>
+          <div class="email-title">
+            Email address
+          </div>
+          <div class=field>
+          <input type="text" placeholder="email@company.com" class="field">
+        </div>
+        <button class="btn" type="button">Subscribe to monthly newsletter</button> 
+        </div>
+        <div class="photo">
+          <img class="photo-item" src=assets\images\illustration-sign-up-desktop.svg>
+        </div>
+      </div>
+    </div>
+  </div>
 
-  Stay updated!
 
-  Join 60,000+ product managers receiving monthly updates on:
-
-  Product discovery and building what matters
-  Measuring to ensure updates are a success
-  And much more!
-
-  Email address
-  email@company.com
-
-  Subscribe to monthly newsletter
-
-  <!-- Sign-up form end -->
-
-  <!-- Success message start -->
-
-  Thanks for subscribing!
-
-  A confirmation email has been sent to ash@loremcompany.com. 
-  Please open it and click the button inside to confirm your subscription.
-
-  Dismiss message
-
-  <!-- Success message end -->
-  
-  <div class="attribution">
+  <!-- <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
-  </div>
+  </div> -->
 </body>
+
 </html>
