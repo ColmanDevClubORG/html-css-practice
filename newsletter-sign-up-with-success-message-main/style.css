@@ -1,0 +1,84 @@
+body {
+    background-color:  hsl(235, 18%, 26%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    font-family: "Roberto", sans-serif;
+}
+
+@font-face {
+  font-family: "Roberto";
+  src: url("./fonts/MyFont-Regular.ttf") format("truetype");
+}
+
+.container {
+    display: flex;
+    height: 65%;
+    width: 55%;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.container img {
+    flex: 1;
+    padding: 20px 0px;   
+}
+
+.text-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px 40px;
+    gap: 10px;
+}
+
+.text-container * {
+    margin: 0; 
+}
+
+.text-container ul {
+    list-style-image: url(./assets/images/icon-list.svg);
+    text-align: left;
+    padding-left: 20px; 
+    size: 10px;
+}
+
+.text-container li {
+    font-size: 16px;
+    line-height: 30px;
+}
+
+.text-container h1 {
+    color: hsl(234, 29%, 20%);
+    text-align: center;
+    font-weight: 700;
+    width: 100%;
+}
+
+.text-container p {
+    font-size: 16px;
+    text-align: left;
+}
+
+.text-container input,
+.text-container button {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.text-container input {
+    border: 2px solid hsl(0, 0%,58%) ;
+    color:  hsl(0, 0%,58%);
+    height: 40px;
+}
+
+.text-container button {
+    background-color: hsl(234, 29%, 20%);
+    height: 45px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
