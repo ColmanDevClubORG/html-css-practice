@@ -1,52 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <link rel="stylesheet" href="index.css">
+  <title>Newsletter Sign-up</title>
 </head>
+
 <body>
 
-  <!-- Sign-up form start -->
+  <div class="maincontainer">
 
-  Stay updated!
+    <div id="formCard" class="center">
 
-  Join 60,000+ product managers receiving monthly updates on:
+      <div class="text">
+        <h1>Stay updated!</h1>
+        <p>Join 60,000+ product managers receiving monthly updates on:</p>
 
-  Product discovery and building what matters
-  Measuring to ensure updates are a success
-  And much more!
+        <ul>
+          <li><img src="./assets/images/icon-list.svg" class="list-icon"> Product discovery and building what matters</li>
+          <li><img src="./assets/images/icon-list.svg" class="list-icon"> Measuring to ensure updates are a success</li>
+          <li><img src="./assets/images/icon-list.svg" class="list-icon"> And much more!</li>
+        </ul>
 
-  Email address
-  email@company.com
+        <label>Email address</label>
+        <p id="errorMsg">Valid email required</p>
+        <input id="emailInput" type="email" placeholder="email@company.com">
 
-  Subscribe to monthly newsletter
+        <button id="subscribeBtn">Subscribe to monthly newsletter</button>
+      </div>
 
-  <!-- Sign-up form end -->
+      <div class="imager">
+        <img src="./assets/images/illustration-sign-up-desktop.svg" alt="Sign Up Illustration">
+      </div>
 
-  <!-- Success message start -->
+    </div>
 
-  Thanks for subscribing!
+    <div id="successCard" class="center">
+      <div class="success-content">
+        <img src="./assets/images/icon-success.svg" class="success-icon" alt="">
 
-  A confirmation email has been sent to ash@loremcompany.com. 
-  Please open it and click the button inside to confirm your subscription.
+        <h1>Thanks for subscribing!</h1>
 
-  Dismiss message
+        <p>
+          A confirmation email has been sent.
+          Please open it and click the button inside to confirm your subscription.
+        </p>
 
-  <!-- Success message end -->
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+        <button id="dismissBtn">Dismiss message</button>
+      </div>
+    </div>
+
   </div>
+
+  <script src="index.js"></script>
 </body>
+
 </html>
