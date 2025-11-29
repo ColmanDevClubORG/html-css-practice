@@ -35,15 +35,25 @@ html {
     position: absolute;
 }
 
-textarea {
+.mail {
+    position: relative;
     display: block;
+    border:gray;
+    width: 100%;
+    padding: 1%;
+    height: 10%;
+    border-width: 20px;
+    resize: none;
+    font-size: 18px;
+    color: gray;
+    margin: 0;
 }
 
 .submit {
     position: relative;
     display: block;
-    width: 30%;
-    padding: 2%;
+    width: 100%;
+    /* padding: 6%; */
     background-color: rgb(35, 38, 61);
     color: white;
     border-radius: 5px;
