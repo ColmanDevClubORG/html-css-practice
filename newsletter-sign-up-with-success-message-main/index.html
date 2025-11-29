@@ -6,7 +6,9 @@
 
   <link rel="stylesheet" href="./style.css">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
+
+  <script src="./script.js" defer></script> 
+
   <title>Frontend Mentor | Newsletter sign-up form with success message</title>
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
@@ -19,7 +21,7 @@
 
   <!-- Sign-up form start -->
 
-  <div class="card">
+  <div class="card" id="first-card">
     <div class="content">
       <h1 class="title">Stay updated!</h1>
   
@@ -34,20 +36,26 @@
       <p class="bold">Email address</p>
       <textarea class="mail">email@company.com</textarea>
 
-      <button class="submit">Subscribe to monthly newsletter</button>
+      <button id="subscribe" class="submit">Subscribe to monthly newsletter</button>
     </div>
     <div class="image"></div>
+  </div>
 
-  <!-- Sign-up form end -->
+  <div id="success-card" class="card">
+      <!-- Sign-up form end -->
 
-  <!-- Success message start -->
+      <!-- Success message start -->
 
-  <!-- Thanks for subscribing!
+      <img class="v-icon" src="./assets/images/icon-success.svg"/>
+      <h1 class="title">Thanks for subscribing!</h1>
 
-  A confirmation email has been sent to ash@loremcompany.com. 
-  Please open it and click the button inside to confirm your subscription.
+      <p>A confirmation email has been sent to <span id="customer-mail" class="bold">ash@loremcompany.com</span>.
+      Please open it and click the button inside to confirm your subscription.</p>
 
-  Dismiss message -->
+      <div class="spacer"></div>
+      <div class="spacer"></div>
+
+      <button id="dismiss" class="submit">Dismiss message</button>
   </div>
   
 
