@@ -1,0 +1,89 @@
+body {
+  background-color: hsl(235, 18%, 26%);
+}
+
+.backOfWite {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5%;
+}
+
+.frontBox {
+  display: flex;
+  flex-direction: row;
+  background-color: white;
+  justify-content: space-around;
+  border-radius: 5%;
+}
+
+.allText {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: 5%;
+  margin-bottom: 10%;
+  margin-top: 5%;
+}
+
+.checkText {
+  display: flex;
+  flex-direction: row;
+  gap: 5%;
+}
+
+@font-face {
+  font-family: 'myFont1';
+  src: url('./assets/fonts/Roboto-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'myFont2';
+  src: url('./assets/fonts/Roboto-Bold.ttf') format('truetype');
+}
+
+.textPage {
+  font-family: "myFont1", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+#higlight {
+  font-family: "myFont2", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.mail {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 5%;
+}
+
+#errorMsg {
+  color: red;
+  font-size: 12px;
+  margin-top: -5px;
+  visibility: hidden; /* JS ישנה ל-visible */
+}
+
+#e-mail {
+  font-family: "myFont2", sans-serif;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+#buttonSub {
+  background-color: hsl(234, 29%, 20%);
+  color: white;
+  cursor: pointer;
+}
+
+.mail input, #buttonSub {
+  width: 300px;
+  padding: 12px;
+  border-radius: 5px;
+  box-sizing: border-box; 
+}

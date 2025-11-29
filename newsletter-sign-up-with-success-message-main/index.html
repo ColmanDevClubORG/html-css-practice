@@ -2,51 +2,55 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
   <title>Frontend Mentor | Newsletter sign-up form with success message</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <link rel="stylesheet" type="text/css" href="./style.css">
 </head>
 <body>
+  <div class="backOfWite">
+    <div class="frontBox">
+      <div class="allText">
 
-  <!-- Sign-up form start -->
+        <h1 class="textPage" id="higlight">Stay updated!</h1>
+        <p class="textPage">Join 60,000+ product managers receiving monthly updates on:</p>
 
-  Stay updated!
+        <div class="checkText">
+          <img src="./assets/images/icon-list.svg">
+          <p class="textPage">Product discovery and building what matters</p>
+        </div>
+        <div class="checkText">
+          <img src="./assets/images/icon-list.svg">
+          <p class="textPage">Measuring to ensure updates are a success</p>
+        </div>
+        <div class="checkText">
+          <img src="./assets/images/icon-list.svg">
+          <p class="textPage">And much more!</p>
+        </div>
 
-  Join 60,000+ product managers receiving monthly updates on:
+        <div class="mail">
+          <label class="textPage" for="email" id="e-mail">Email address</label>
+          <input id="email" type="text" placeholder="email@example.com">
+          <p id="errorMsg"></p>
+          <div class="subs">
+            <button id="buttonSub" type="button">Subscribe to monthly newsletter</button>
+          </div>
+        </div>
 
-  Product discovery and building what matters
-  Measuring to ensure updates are a success
-  And much more!
+      </div>
 
-  Email address
-  email@company.com
+      <div class="frontBox">
+        <img src="./assets/images/illustration-sign-up-desktop.svg">
+      </div>
 
-  Subscribe to monthly newsletter
-
-  <!-- Sign-up form end -->
-
-  <!-- Success message start -->
-
-  Thanks for subscribing!
-
-  A confirmation email has been sent to ash@loremcompany.com. 
-  Please open it and click the button inside to confirm your subscription.
-
-  Dismiss message
-
-  <!-- Success message end -->
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+    </div>
   </div>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Linoy Rainshtein</a>.
+  </div>
+
+  <script src="./scrips.js"></script>
 </body>
 </html>
