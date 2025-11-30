@@ -77,7 +77,6 @@ p {
     display: block;
     width: 100%;
     font-weight: bold;
-    /* padding: 6%; */
     background-color: rgb(35, 38, 61);
     color: white;
     border-radius: 8px;
@@ -151,7 +150,7 @@ span p {
 
 /* Responsive design */
 
-@media screen and (width <= 440px) {
+@media screen and (max-width: 440px) {
 
     html {
         background-color: white;
@@ -202,4 +201,24 @@ span p {
         margin-top: 10px;
     }   
 
+    #success-card {
+        left: 0;
+        width: 80%;
+        height: 100vh;
+        padding: 10%;
+    }  
+    
+    #success-card p {
+        font-size: 20px;
+    }   
+
+    .v-icon {
+        margin-top: 30%;
+        width: 70px;
+    }
+
+    #dismiss {
+        position: relative;
+        margin-top: 90%;
+    }
 }
