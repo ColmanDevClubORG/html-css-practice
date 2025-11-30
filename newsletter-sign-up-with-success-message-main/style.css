@@ -219,6 +219,10 @@ span p {
 
     #dismiss {
         position: relative;
-        margin-top: 90%;
+        margin-top: 80%;
+    }
+
+    #errormsg {
+        right: 20px;
     }
 }
