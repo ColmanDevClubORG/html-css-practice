@@ -76,6 +76,7 @@ p {
     position: relative;
     display: block;
     width: 100%;
+    font-weight: bold;
     /* padding: 6%; */
     background-color: rgb(35, 38, 61);
     color: white;
@@ -145,4 +146,60 @@ span p {
     font-family: "assignmentfont";
     src: url("./assets/fonts/Roboto-Bold.ttf");
     font-weight: bold; /* Or font-weight: bold; */
+}
+
+
+/* Responsive design */
+
+@media screen and (width <= 440px) {
+
+    html {
+        background-color: white;
+    }
+
+    .card {
+        border-radius: 0;
+        width: 100vw;
+        height: 100vh;
+        left: 0;
+        top: 0;
+        padding: 0;
+    }
+
+    .image {
+        background-image: url("./assets/images/illustration-sign-up-mobile.svg");
+        width: 100%;
+        top: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .content {
+        width: 80%;
+        position: absolute;
+        top: 32%;
+        padding: 10%;
+        z-index: 2;
+        font-size: 18px;
+    }
+
+    .spacer {
+        height: 5px;
+    }
+
+    .title {
+        font-size: 45px;
+        margin: 5% 0 2% 0;
+    }
+
+    .mail {
+        font-size: 18px;
+        padding: 8% 2% 2% 6%;
+    }
+
+    .submit {
+        font-size: 16px;
+        margin-top: 10px;
+    }   
+
 }
