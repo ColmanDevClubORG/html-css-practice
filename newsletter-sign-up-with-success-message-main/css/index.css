@@ -1,0 +1,16 @@
+.max-width {
+  width: 100%;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+.font-weight-bold {
+  font-weight: 600;
+}
+.hidden {
+  display: none;
+}
+.block {
+  display: block;
+}
